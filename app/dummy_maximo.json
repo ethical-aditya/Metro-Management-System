@@ -1,0 +1,26 @@
+[
+  {
+    "train_id": "KM01",
+    "job_card_status": "OPEN",
+    "work_order_id": "WO1001",
+    "description": "Brake overheating inspection"
+  },
+  {
+    "train_id": "KM02",
+    "job_card_status": "CLOSED",
+    "work_order_id": "WO1002",
+    "description": "Routine scheduled inspection completed"
+  },
+  {
+    "train_id": "KM03",
+    "job_card_status": "OPEN",
+    "work_order_id": "WO1003",
+    "description": "HVAC noise diagnosis"
+  },
+  {
+    "train_id": "KM04",
+    "job_card_status": "CLOSED",
+    "work_order_id": "WO1004",
+    "description": "Routine cleaning completed"
+  }
+]

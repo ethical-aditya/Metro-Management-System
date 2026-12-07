@@ -1,1 +1,0 @@
-"""Metro Management System package."""
